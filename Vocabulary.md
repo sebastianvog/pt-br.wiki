@@ -8,3 +8,13 @@
 | Paragraph   | |
 | Paragraph   | Text        |
 | Paragraph   | Text        |
+
+## How to say 'You are welcome'
+1. De nada
+1. Imagina 
+1. Por nada
+1. Que isso, nao foi nada 
+1. Nao ha de que
+
+ 
+
