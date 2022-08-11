@@ -10,11 +10,18 @@
 | Paragraph   | Text        |
 
 ## How to say 'You are welcome'
+1. Que isso...
 1. De nada
 1. Imagina 
 1. Por nada
 1. Que isso, nao foi nada 
-1. Nao ha de que
+1. Nao ha de que (mais antigo)
+1. Nao tem de que (mais antigo)
+
+Imagina nao foi nada
+Qe isso imagino
+
+
 
  
 
