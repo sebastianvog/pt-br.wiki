@@ -9,11 +9,19 @@
 | Paragraph   | Text        |
 | Paragraph   | Text        |
 
-## Nouns
+## Random
 | Portuguese  | English|Example |
 | ----------- | ----------- |---------------|
 | o faro  | scent (or animals)       | example here|
 |Olfato|smell|Infelizmente, eu não tenho olfato.|
+
+
+
+## Sports related
+| Portuguese  | English|Example |
+| ----------- | ----------- |---------------|
+|segundo tempo  | second half| soccer, second half|
+
 
 ## How to say 'You are welcome'
 1. Que isso...
