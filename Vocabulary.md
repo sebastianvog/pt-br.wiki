@@ -5,16 +5,15 @@
 | ----------- | ----------- |---------------|
 | a tempestade  | storm       | Essa tempestade vai trazer muita chuva|
 | relâmpago   | lightening, flash|https://context.reverso.net/translation/portuguese-english/rel%C3%A2mpago|
-|  | |
-| Paragraph   | Text        |
-| Paragraph   | Text        |
+| word   | Text        |
+| word   | Text        |
 
 ## Random
 | Portuguese  | English|Example |
 | ----------- | ----------- |---------------|
 | o faro  | scent (or animals)       | example here|
 |Olfato|smell|Infelizmente, eu não tenho olfato.|
-| Lar doce Lar| Home sweet home|example|
+| Lar doce lar| Home sweet home|example|
 
 
 
