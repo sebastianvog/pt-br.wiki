@@ -18,6 +18,7 @@ Morri em 2500 reais
 **Ta de ressaca**  
 _To be hungover_  
 
-
+**Me deu um branco**  
+_I couldn't remember_
 
 ***
