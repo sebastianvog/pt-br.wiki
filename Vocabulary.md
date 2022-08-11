@@ -16,7 +16,7 @@
 | Lar doce lar| Home sweet home|example|
 
 
-## Kitchen Food
+## In the kitchen
 | Portuguese  | English|Example |
 | ----------- | ----------- |---------------|
 |Picolé|Popsicle|example|
@@ -28,6 +28,11 @@
 |a Torneira|Faucet| Na torneira tem um filtro acoplado|
 | Aarmário de cozinha| kitchen cabinet||
 |Gavetas| Kitchen drawers||
+|Pratos| Plates||
+|talheres|||
+|garfo e faca| Fork and knife||
+|Colher|Spoon||
+
 
 
 
