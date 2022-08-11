@@ -14,6 +14,7 @@
 | o faro  | scent (or animals)       | example here|
 |Olfato|smell|Infelizmente, eu não tenho olfato.|
 | Lar doce lar| Home sweet home|example|
+|Na ponta da lingua| At the tip of the tongue|tá na ponta da lingua|
 
 
 ## In the kitchen
