@@ -12,7 +12,9 @@
 
 Tamos juntos.  
 
-Estamos juntos
+Estamos juntos.  
+Morri em 2500 reais  
+
 
 
 
