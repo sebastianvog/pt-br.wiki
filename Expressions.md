@@ -15,6 +15,8 @@ Tamos juntos.
 Estamos juntos.  
 Morri em 2500 reais  
 
+**Ta de ressaca**  
+_To be hungover_  
 
 
 
