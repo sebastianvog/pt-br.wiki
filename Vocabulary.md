@@ -16,6 +16,21 @@
 | Lar doce lar| Home sweet home|example|
 
 
+## Kitchen Food
+| Portuguese  | English|Example |
+| ----------- | ----------- |---------------|
+|Picolé|Popsicle|example|
+|Feezer|Feezer||
+|Geladeira ou Refigerador | Refrigerator||
+|congelador |Ice section of Fridge||
+|Fogão|Oven ||
+|Pia|Sink||
+|a Torneira|Faucet| Na torneira tem um filtro acoplado|
+| Aarmário de cozinha| kitchen cabinet||
+|Gavetas| Kitchen drawers||
+
+
+
 
 ## Sports related
 | Portuguese  | English|Example |
