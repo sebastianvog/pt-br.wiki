@@ -30,7 +30,7 @@
 | Armário  de cozinha| kitchen cabinet||
 |Gavetas| Kitchen drawers||
 |Pratos| Plates||
-|talheres|||
+|talheres|Utensils||
 |garfo e faca| Fork and knife||
 |Colher|Spoon||
 
