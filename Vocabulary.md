@@ -27,7 +27,7 @@
 |Fogão|Oven ||
 |Pia|Sink||
 |a Torneira|Faucet| Na torneira tem um filtro acoplado|
-| Aarmário de cozinha| kitchen cabinet||
+| Armário  de cozinha| kitchen cabinet||
 |Gavetas| Kitchen drawers||
 |Pratos| Plates||
 |talheres|||
@@ -49,12 +49,12 @@
 1. De nada
 1. Imagina 
 1. Por nada
-1. Que isso, nao foi nada 
-1. Nao ha de que (mais antigo)
-1. Nao tem de que (mais antigo)
+1. Que isso, não foi nada 
+1. Não há de que (mais antigo)
+1. Não  tem de que (mais antigo)
 
-Imagina nao foi nada
-Qe isso imagino
+Imagina não foi nada
+Que isso, imagina 
 
 
 
